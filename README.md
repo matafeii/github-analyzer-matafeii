@@ -23,9 +23,6 @@ Try: `torvalds`, `octocat`, `vercel`, your username!
 
 ## 📱 Screenshot
 
-_(Add screenshot after deploy)_
-
-![Dashboard](screenshot.png)
 
 ## 🛠 Tech Stack
 
@@ -46,9 +43,6 @@ Open http://localhost:5173
 
 ## 🌐 Deploy to Vercel (1-click)
 
-1. [Deploy button](#) or Vercel dashboard
-2. Import repo
-3. Done! Custom domain optional.
 
 ## 📈 Dev Score Formula
 
@@ -61,7 +55,7 @@ score = repos.length * 2 + total_stars * 3 + estimated_commits
 - <100: Junior
 - <500: Strong Junior
 - <2000: Middle
-- 2000+: Senior
+- 2000+: Se
 
 ## 🤝 Contributing
 
